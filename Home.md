@@ -1,6 +1,6 @@
 # Betaflight Configuration Checklist
 
-### Flash betaflight last version
+### 1. Flash betaflight last version
 
 |Quad    |Board      |Target    |
 |--------|-----------|----------|
@@ -8,7 +8,7 @@
 |x210    |Revo F4    |          |
 |Awesome |Omnibus F4 |OMNIBUSF4 |
 
-### Connect to betaflight configurator
+### 2. Connect to betaflight configurator
 
 If DFU when connected : 
 
