@@ -2,6 +2,12 @@
 
 ### Flash betaflight last version
 
+|Board   |Target   |
+|---|---|
+|LUX   |LUX_RACE   |
+|   |   |
+|Omnibus   |   |
+
 ### Connect to betaflight configurator
 
 If DFU when connected : 
