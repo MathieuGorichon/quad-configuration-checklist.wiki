@@ -2,11 +2,11 @@
 
 ### Flash betaflight last version
 
-|Board   |Target   |
-|---|---|
-|LUX   |LUX_RACE   |
-|   |   |
-|Omnibus   |   |
+|Quad    |Board      |Target    |
+|--------|-----------|----------|
+|Lisam   |LUX        |LUX_RACE  |
+|x210    |Revo F4    |          |
+|Awesome |Omnibus F4 |OMNIBUSF4 |
 
 ### Connect to betaflight configurator
 
