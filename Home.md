@@ -14,14 +14,15 @@ If DFU when connected :
 
     $ systemctl stop ModemManager.service
 
-### Setup ports
+### 3. Setup ports (TODO: setup for each quad)
 
     USB VCP : MSP 115200
     UART 1 : Seria RX
 
-### Check orientation
+### 4. Check orientation
 
-Betaflight configurator, "configuration" tab, "Board and Sensor Alignment" section. Normally, you justt have to change yaw field.
+1. Use main tab of betaflight configurator. Move quad to know if it is correctly configured.
+2. If not, configure orientation in "configuration" tab of betaflight configurator, in "Board and Sensor Alignment" section. Normally, you just have to change yaw field.
 
 ### Configuration Tab
 
