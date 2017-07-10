@@ -45,7 +45,7 @@ System Configuration section :
 |Lisam   |LUX        |  |
 |x210    |Revo F4    |          |
 |Awesome |Omnibus F4 | |
-    
+    Gyro LPF : https://oscarliang.com/best-looptime-flight-controller/
  Other Features Section
      Airmode ON
      All others OFF
