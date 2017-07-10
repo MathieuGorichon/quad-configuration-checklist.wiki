@@ -39,6 +39,12 @@ System Configuration section :
     Gyro update frequency : 8 KHZ
     PID loop frequency : 8 KHZ
     Accelerometer : ON (for motors vibrations measurement)
+
+|Quad    |Board      |Gyro update frequency    |
+|--------|-----------|----------|
+|Lisam   |LUX        |  |
+|x210    |Revo F4    |          |
+|Awesome |Omnibus F4 | |
     
  Other Features Section
      Airmode ON
